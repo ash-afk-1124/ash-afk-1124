@@ -12,7 +12,7 @@ Correct first. Fast second. Clever last.
 **[The Crown Blackjack](https://thecrownblackjack.sharmaaarush.com)** · `React` `TypeScript` `Web Crypto`  
 Six-deck simulator. Rules engine isolated from the UI, Fisher–Yates with rejection sampling to remove modulo bias, and balances held as integer pence.
 
-**SUITED** · `TypeScript` `PostgreSQL` `FastAPI` `ONNX Runtime`  
+**[SUITED](https://suited.sharmaaarush.com)** · `TypeScript` `PostgreSQL` `FastAPI` `ONNX Runtime`  
 Turns photos of clothes into outfits. Queued image processing in a separate Python service, with row-level security enforced in the database.
 
 **AI Video Studio** · `Python` `NumPy` `FFmpeg`  
